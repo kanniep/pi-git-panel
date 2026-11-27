@@ -1,0 +1,46 @@
+{
+  "name": "@kanniep/pi-git-panel",
+  "version": "0.1.0",
+  "description": "Zed-style interactive split Git panel extension for Pi with selective staging, live intra-line diffs, streaming LLM commit messages, sync actions, and commit history.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kantapon Pornprasertsakul <43884417+kanniep@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kanniep/pi-git-panel.git"
+  },
+  "homepage": "https://github.com/kanniep/pi-git-panel#readme",
+  "bugs": {
+    "url": "https://github.com/kanniep/pi-git-panel/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "git",
+    "diff",
+    "commit",
+    "tui"
+  ],
+  "files": [
+    "index.ts",
+    "types.ts",
+    "git.ts",
+    "diff-format.ts",
+    "commit-llm.ts",
+    "ui/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
